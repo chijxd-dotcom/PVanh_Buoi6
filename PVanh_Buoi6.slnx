@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PVanh_Buoi6/PVanh_Buoi6.csproj" />
+  <Project Path="BUS/BUS.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="DTO/DTO.csproj" />
+</Solution>
